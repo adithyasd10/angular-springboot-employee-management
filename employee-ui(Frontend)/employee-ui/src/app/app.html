@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Employee Manager</title>
+</head>
+<body>
+<div class="toolbar">
+  <h2>Employee Manager</h2>
+  <button class="add-btn" (click)="togglePanel()">+</button>
+</div>
+
+<div class="container">
+  
+  <div class="content">
+    <app-employees></app-employees>
+  </div>
+
+  <div class="side-panel" [class.open]="isPanelOpen">
+    <app-employee-form (close)="togglePanel()"></app-employee-form>
+  </div>
+
+</div>
+
+</body>
+</html>

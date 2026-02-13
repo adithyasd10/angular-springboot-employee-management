@@ -1,0 +1,17 @@
+<div class="form-container">
+  <h3>Add Employee</h3>
+
+  <label for="firstName">First Name</label>
+  <input id="firstName" type="text" placeholder="First Name" [(ngModel)]="employee.firstName">
+  <label for="lastName">Last Name</label>
+  <input id="lastName" type="text" placeholder="Last Name" [(ngModel)]="employee.lastName">
+  <label for="phone">Phone</label>
+  <input id="phone" type="tel" placeholder="Phone" [(ngModel)]="employee.phone">
+  <label for="email">Email</label>
+  <input id="email" type="email" placeholder="Email" [(ngModel)]="employee.email">
+
+  <div class="buttons">
+    <button type="button" class="submit" (click)="submit()">Submit</button>
+    <button type="button" class="delete" (click)="delete()">Delete</button>
+  </div>
+</div>

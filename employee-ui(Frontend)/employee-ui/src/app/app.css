@@ -1,0 +1,50 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.toolbar {
+  height: 60px;
+  background: #2c3e50;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+}
+
+.add-btn {
+  font-size: 24px;
+  padding: 5px 15px;
+  background: #27ae60;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.container {
+  display: flex;
+  height: calc(100vh - 60px);
+  position: relative;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Side panel */
+.side-panel {
+  width: 320px;
+  background: #ecf0f1;
+  position: absolute;
+  right:-320px;
+  top: 0;
+  height: 100%;
+  transition: right 0.3s ease;
+  box-shadow: -2px 0 8px rgba(0,0,0,0.2);
+}
+
+.side-panel.open {
+  right: 0;
+}
